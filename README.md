@@ -1,16 +1,59 @@
-## Hi there 👋
+
 
 <!--
-**ennafiaasma-art/ennafiaasma-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*# Bonjour 👋
 
-Here are some ideas to get you started:
+Je suis  Asma Ennafia étudiant en développement digital passionné par le développement web et les systèmes réseaux.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Compétences
+
+- HTML
+- CSS
+- Tailwind CSS
+- PHP
+- MySQL
+- Git & GitHub
+- Réseaux informatiques
+
+
+## 🎓 Formation
+
+### Technicien Spécialisé en Résaux et systéme
+- Développement Web
+- PHP & MySQL
+- Programmation Orientée Objet
+- Réseaux informatiques
+
+### Baccalauréat
+
+
+
+
+## 🌍 Langues
+
+- Arabe : Langue maternelle
+- Français : Niveau intermédiaire
+- Anglais : Niveau basique
+
+
+
+
+## 📚 Projets
+
+### 📌 EduQuiz
+Application de quiz en ligne avec :
+- authentification
+- score automatique
+- correction des réponses
+- architecture POO
+
+### 📌 Gestion Bibliothèque
+Application PHP/MySQL pour :
+- gérer les livres
+- gérer les emprunts
+- espace administrateur
+
+## 📫 Contact
+
+- Email : ennafiaasma@gmail.com
+- GitHub : https://github.com/ennafiaasma-art/ennafiaasma-art
